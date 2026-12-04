@@ -1,0 +1,18 @@
+# Nmap 7.95 scan initiated Fri Dec  4 08:07:56 2026 as: nmap -p 80 --script http-enum,http-methods -oN scans/nmap-http-enum.txt 192.168.122.40
+Nmap scan report for 192.168.122.40 (192.168.122.40)
+Host is up (0.00032s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+| http-enum: 
+|   /tikiwiki/: Tikiwiki
+|   /test/: Test page
+|   /phpinfo.php: Possible information file
+|   /phpMyAdmin/: phpMyAdmin
+|   /doc/: Potentially interesting directory w/ listing on 'apache/2.2.8 (ubuntu) dav/2'
+|   /icons/: Potentially interesting folder w/ directory listing
+|_  /index/: Potentially interesting folder
+
+# Nmap done at Fri Dec  4 08:07:56 2026 -- 1 IP address (1 host up) scanned in 0.50 seconds
